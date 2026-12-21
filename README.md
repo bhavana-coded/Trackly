@@ -131,7 +131,19 @@ Open the local URL displayed by Vite, usually:
 
 ## Screenshots and Demonstration
 
-Screenshots of the dashboard, application management interface, Kanban board, and analytics will be added here.
+### Dashboard – Light Mode
+![Dashboard](screenshots/t1.png)
+
+### Dashboard – Dark Mode
+![Dark Dashboard](screenshots/t2.png)
+
+### Applications List
+![Applications](screenshots/t3.png)
+
+![Applications Additional View](screenshots/t4.png)
+
+### Kanban Board
+![Kanban Board](screenshots/t5.png)
 
 ## AI Development Experience – Code0
 
