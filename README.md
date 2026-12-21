@@ -147,11 +147,43 @@ Open the local URL displayed by Vite, usually:
 
 ## AI Development Experience – Code0
 
-Code0 was used as an AI-assisted development tool during the development of Trackly.
+## AI Development Experience – Code0
 
-The following section documents selected development activities, the assistance received, independent verification, and the final outcomes.
+Code0 was used as an AI-assisted development and code review tool during the development validation of Trackly.
 
-*Add 3–5 actual Code0 activities here. Each entry should describe the task, how Code0 helped, what was independently tested, and the outcome.*
+The following activities demonstrate how Code0 helped analyse the application, identify potential issues, and improve understanding of the implementation.
+
+### 1. Project Architecture Analysis
+- **Task:** Analyse the overall MERN application architecture.
+- **How Code0 helped:** Explained the React frontend, Express backend, MongoDB integration, REST API endpoints, and application data flow.
+- **Independent verification:** Reviewed the project folders, source files, API routes, and database configuration.
+- **Outcome:** Gained a clearer understanding of the client-server architecture and how application data moves through the system.
+
+### 2. React Frontend Code Review
+- **Task:** Review App.jsx and style.css for maintainability and potential issues.
+- **How Code0 helped:** Identified opportunities for component separation, improved state management, loading states, form validation, performance, accessibility, and responsive styling.
+- **Independent verification:** Inspected the existing React components and checked the suggested areas against the running application.
+- **Outcome:** Identified frontend improvements that could make the application easier to maintain and use.
+
+### 3. Backend API Review
+- **Task:** Review Express REST API endpoints and request handling.
+- **How Code0 helped:** Analysed GET, POST, PATCH, and DELETE operations, identifying validation gaps, error-handling inconsistencies, and potential edge cases.
+- **Independent verification:** Compared the observations with the existing Express route implementations.
+- **Outcome:** Identified improvements for API validation, HTTP status codes, database query handling, and error responses.
+
+### 4. MongoDB and Mongoose Integration Review
+- **Task:** Analyse the Job schema, validation rules, default values, dates, and activity tracking.
+- **How Code0 helped:** Highlighted potential issues involving date consistency, optional fields, enum validation, and concurrent updates.
+- **Independent verification:** Reviewed the Mongoose schema and database operations without changing existing records.
+- **Outcome:** Developed a better understanding of data validation and consistency considerations.
+
+### 5. Testing and Debugging Checklist
+- **Task:** Prepare a manual testing checklist for the application's major workflows.
+- **How Code0 helped:** Generated test scenarios covering CRUD operations, Kanban, filters, analytics, reminders, CSV export, and dark mode.
+- **Independent verification:** Reviewed the expected results and identified workflows requiring manual execution.
+- **Outcome:** Created a structured testing plan and identified potential bugs for further investigation.
+
+**Note:** These Code0 activities were performed as read-only analysis and review. Suggested improvements and test scenarios were not treated as implemented fixes or successfully executed tests without independent verification.
 
 ## Future Improvements
 
