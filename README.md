@@ -147,8 +147,6 @@ Open the local URL displayed by Vite, usually:
 
 ## AI Development Experience – Code0
 
-## AI Development Experience – Code0
-
 Code0 was used as an AI-assisted development and code review tool during the development validation of Trackly.
 
 The following activities demonstrate how Code0 helped analyse the application, identify potential issues, and improve understanding of the implementation.
